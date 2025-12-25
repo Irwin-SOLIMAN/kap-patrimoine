@@ -1,0 +1,9 @@
+# robots.txt pour KAP Patrimoine
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://votredomaine.com/sitemap.xml
+
+# Crawl-delay (optionnel, pour éviter une surcharge du serveur)
+Crawl-delay: 1
